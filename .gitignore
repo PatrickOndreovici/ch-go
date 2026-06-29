@@ -1,0 +1,44 @@
+# Binaries
+ch-go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+/bin/
+/build/
+/dist/
+
+# Test & coverage
+*.test
+*.out
+coverage.*
+
+# Go workspace / vendoring
+go.work
+go.work.sum
+/vendor/
+
+# Data files
+/data/*
+!/data/.gitkeep
+*.osm.pbf
+*.osm
+*.csv
+*.parquet
+*.bin
+
+# JetBrains IDE
+.idea/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Env files
+.env
+.env.local
+*.local
